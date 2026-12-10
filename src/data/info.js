@@ -1,10 +1,14 @@
+// Semua isi situs ada di sini. Ubah teks di sini, bukan di komponen.
+
 export const info = {
   name: "Novan Karesa Imawan",
-  roles: ["Web Developer", "Designer", "Video Editor", "Creator"],
-  tagline: "Video Editor dan Web Developer.",
-  location: "Kulon Progo, DIY",
+  tagline: "Freelance edit video pendek dan bikin website sederhana.",
+  roles: ["Editor Video Pendek", "Pembuat Website"],
+  location: "Jogja, DIY",
   education: "Mahasiswa Universitas Amikom Yogyakarta, angkatan 2024",
-  email: "novankaresa@students.amikom.ac.id",
+  photo: "images/profil.jpg", // relatif ke folder public/
+  email: "nopanpeno@gmail.com",
+  whatsapp: "6282225115772", // kode negara tanpa +. Kosong = tombol tidak tampil.
   youtube: "https://www.youtube.com/@JvstNovan_",
   history: [
     { year: "2024 - sekarang", place: "Universitas Amikom Yogyakarta" },
@@ -12,8 +16,90 @@ export const info = {
   ],
 };
 
+export const services = [
+  {
+    id: 1,
+    title: "Edit video pendek",
+    desc: "Shorts, Reels, dan TikTok dari footage mentah atau dibuat dengan AI.",
+    points: [
+      "Potong jeda dan jump cut",
+      "Subtitle yang jelas",
+      "Musik yang pas dengan beat",
+    ],
+  },
+  {
+    id: 2,
+    title: "Website sederhana",
+    desc: "Website satu halaman untuk katalog, atau web tools kecil.",
+    points: [
+      "Katalog dengan tombol WhatsApp",
+      "Tools kecil yang langsung bisa dipakai di browser",
+    ],
+  },
+];
+
+// Website yang saya buat. Semua demo bisa dibuka langsung.
+export const webProjects = [
+  {
+    id: 1,
+    title: "Konvertin",
+    subtitle: "Konverter file all-in-one",
+    desc: "355 tool konversi file, dijelaskan di README proyek.",
+    demo: "https://nopanpeno.github.io/Konvertin/",
+  },
+  {
+    id: 2,
+    title: "NvanPass",
+    subtitle: "Kirim file browser ke browser",
+    desc: "Kirim file lewat WebRTC dan QR, tanpa server.",
+    demo: "https://nopanpeno.github.io/NvanPass/",
+  },
+  {
+    id: 3,
+    title: "NvanQR",
+    subtitle: "Generator dan pembaca QR",
+    desc: "QR untuk teks dan Wi-Fi, unduh sebagai PNG atau SVG.",
+    demo: "https://nopanpeno.github.io/NvanQR/",
+  },
+  {
+    id: 4,
+    title: "NvanHub",
+    subtitle: "Kumpulan semua proyek",
+    desc: "Halaman hub yang merangkum semua web tools saya.",
+    demo: "https://nopanpeno.github.io/NvanHub/",
+  },
+];
+
+// Karya video. Angka views diambil dari audit 8 Des 2026, perbarui kalau sudah berubah.
+export const videoGroups = [
+  {
+    id: 1,
+    title: "Preset Alight Motion, Vanz Nation",
+    subs: "24,2 rb subscriber",
+    note: "Shorts edit tren Mobile Legends, beat-sync ke musik.",
+    channel: "https://www.youtube.com/@JvstNovan_",
+    items: [
+      { title: "PRESET ML — I Will Be Fine", views: "24.358 views", url: "https://www.youtube.com/shorts/4WoOtUT1Fqs" },
+      { title: "PRESET ML — Pak Ko Di Style", views: "14.164 views", url: "https://www.youtube.com/shorts/89AnhYjWEGk" },
+      { title: "PRESET ML — Rindu Aku Rindu Kamu", views: "13.863 views", url: "https://www.youtube.com/shorts/RVkG5xBwEkI" },
+    ],
+  },
+  {
+    id: 2,
+    title: "Shorts edukasi, Serae chan.",
+    subs: "17 rb subscriber",
+    note: "Ide, naskah, produksi AI, dan editing dikerjakan sendiri.",
+    channel: "https://www.youtube.com/@JvstNovan",
+    items: [
+      { title: "Kenapa Orang Indonesia Suka Ngaret?", views: "1.488 views", url: "https://www.youtube.com/shorts/Fq1HrKV_MNQ" },
+      { title: "Kenapa Ojol Doyan Lewat Jalan Tikus?", views: "1.378 views", url: "https://www.youtube.com/shorts/UjYLdmfJEGE" },
+      { title: "KUCING TIDUR 15 JAM?!", views: "1.363 views", url: "https://www.youtube.com/shorts/Nt1PojLb_zU" },
+    ],
+  },
+];
+
 export const skills = [
-  { id: 1, title: "Editing Video", tool: "Alight Motion", level: "Ahli", percent: 95 },
-  { id: 2, title: "Desain", tool: "Photoshop", level: "Pemula", percent: 65 },
-  { id: 3, title: "Web Development", tool: "C++, JavaScript", level: "Pemula", percent: 50 },
+  { id: 1, title: "Editing video", tool: "Alight Motion", level: "Ahli" },
+  { id: 2, title: "Desain", tool: "Photoshop", level: "Pemula" },
+  { id: 3, title: "Web development", tool: "HTML, CSS, JavaScript, C++", level: "Pemula" },
 ];

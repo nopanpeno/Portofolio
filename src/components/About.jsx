@@ -2,19 +2,21 @@ import { info } from "../data/info";
 
 export default function About() {
   return (
-    <section id="about" className="section about">
-      <h2>Tentang Saya</h2>
-      <div className="about-wrap">
-        <img src="/images/profil.jpg" alt={info.name} className="profile-img" />
+    <section id="tentang" className="section">
+      <div className="container about">
         <div>
-          <p>{info.tagline}</p>
-          <p>Tinggal di {info.location}.</p>
+          <h2>Tentang</h2>
+          <p className="lead">Tinggal di {info.location}.</p>
           <p>{info.education}.</p>
-          <h3>Riwayat Pendidikan</h3>
+        </div>
+
+        <div>
+          <h3>Riwayat pendidikan</h3>
           <ul className="timeline">
             {info.history.map((h) => (
               <li key={h.year}>
-                <strong>{h.year}</strong> · {h.place}
+                <strong>{h.year}</strong>
+                {h.place}
               </li>
             ))}
           </ul>

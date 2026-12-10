@@ -1,22 +1,46 @@
 import { useState } from "react";
 import { info } from "../data/info";
 
+const links = [
+  { href: "#jasa", label: "Jasa" },
+  { href: "#karya", label: "Karya" },
+  { href: "#tentang", label: "Tentang" },
+  { href: "#skills", label: "Skill" },
+];
+
 export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="navbar">
-      <span className="logo">{info.name}</span>
-      <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Buka menu">
-        ☰
-      </button>
-      <ul className={open ? "nav-links open" : "nav-links"} onClick={() => setOpen(false)}>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#contact">Kontak</a></li>
-      </ul>
+    <nav className="navbar" aria-label="Utama">
+      <div className="container">
+        <a href="#home" className="logo">{info.name}</a>
+
+        <button
+          className="menu-btn"
+          onClick={() => setOpen(!open)}
+          aria-label={open ? "Tutup menu" : "Buka menu"}
+          aria-expanded={open}
+          aria-controls="nav-links"
+        >
+          {open ? "✕" : "☰"}
+        </button>
+
+        <ul
+          id="nav-links"
+          className={open ? "nav-links open" : "nav-links"}
+          onClick={() => setOpen(false)}
+        >
+          {links.map((l) => (
+            <li key={l.href}>
+              <a href={l.href}>{l.label}</a>
+            </li>
+          ))}
+          <li>
+            <a href="#kontak" className="nav-cta">Hubungi saya</a>
+          </li>
+        </ul>
+      </div>
     </nav>
   );
 }
