@@ -1,4 +1,5 @@
 import { webProjects, videoGroups } from "../data/info";
+import LiteShort from "./LiteShort";
 
 export default function Works() {
   return (
@@ -27,6 +28,7 @@ export default function Works() {
               <div key={g.id} className="channel">
                 <h4>{g.title}</h4>
                 <p className="meta">{g.subs}. {g.note}</p>
+                <LiteShort id={g.items[0].url.split("/shorts/")[1]} title={g.items[0].title} />
                 <ul className="video-list">
                   {g.items.map((v) => (
                     <li key={v.url}>

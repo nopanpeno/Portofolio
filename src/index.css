@@ -85,6 +85,14 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 .service li { padding-left: 20px; position: relative; }
 .service li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 10px; height: 2px; background: var(--blue); }
 .service .link { display: inline-block; margin-top: 20px; }
+.process { padding: 32px 0 8px; border-top: 1px solid var(--ink); margin-top: 8px; }
+.process h3 { font-size: 1.6rem; }
+.process ol { list-style: none; padding: 0; margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; counter-reset: step; }
+.process li { counter-increment: step; }
+.process li::before { content: counter(step); display: block; font-family: var(--head); font-size: 1.5rem; color: var(--blue); font-weight: 650; }
+.process li strong { display: block; margin-top: 4px; }
+.process li span { display: block; margin-top: 4px; color: var(--muted); font-size: 0.95rem; }
+.pricing { margin-top: 28px; color: var(--muted); max-width: 56ch; }
 
 /* Karya: website */
 .sub-head { font-size: 1.3rem; margin-bottom: 8px; }
@@ -107,6 +115,14 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 .video-list a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
 .video-list .views { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.95rem; }
 .channel .link { display: inline-block; margin-top: 16px; }
+.lite-short { position: relative; width: min(100%, 220px); aspect-ratio: 9 / 16; margin-bottom: 20px; background: #0e1525; border-radius: 8px; overflow: hidden; }
+.lite-short button { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.lite-short img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lite-short iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.lite-play { position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: var(--blue); box-shadow: 0 2px 12px rgba(0,0,0,0.35); }
+.lite-play::after { content: ""; position: absolute; left: 22px; top: 17px; border-left: 17px solid #fff; border-top: 11px solid transparent; border-bottom: 11px solid transparent; }
+.lite-short button:hover .lite-play { background: var(--blue-deep); }
+.lite-short button:focus-visible { outline: 3px solid var(--blue); outline-offset: -3px; }
 
 /* Tentang */
 .about-lead { font-family: var(--head); font-size: clamp(1.35rem, 2.4vw, 1.75rem); line-height: 1.3; letter-spacing: -0.015em; max-width: 30ch; }
@@ -142,6 +158,7 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
   .split > .side { position: static; }
   .web-row { grid-template-columns: 1fr; gap: 8px; }
   .channels, .about-cols { grid-template-columns: 1fr; }
+  .process ol { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
   .menu-btn { display: block; }

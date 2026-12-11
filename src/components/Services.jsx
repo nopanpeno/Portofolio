@@ -1,4 +1,4 @@
-import { services } from "../data/info";
+import { services, process, pricing } from "../data/info";
 
 export default function Services() {
   return (
@@ -21,6 +21,19 @@ export default function Services() {
               </ul>
             </article>
           ))}
+
+          <div className="process">
+            <h3>Cara kerja</h3>
+            <ol>
+              {process.map((p) => (
+                <li key={p.id}>
+                  <strong>{p.title}</strong>
+                  <span>{p.desc}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="pricing">{pricing}</p>
+          </div>
         </div>
       </div>
     </section>
