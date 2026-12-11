@@ -17,7 +17,7 @@ export default function About() {
               {skills.map((s) => (
                 <li key={s.id}>
                   <strong>{s.title}</strong>
-                  <span>{s.tool} (level {s.level.toLowerCase()})</span>
+                  <span>{s.tools.map((t) => `${t.name} (${t.level.toLowerCase()})`).join(", ")}</span>
                 </li>
               ))}
             </ul>

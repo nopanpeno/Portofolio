@@ -136,9 +136,25 @@ export const proof = [
 ];
 
 export const skills = [
-  { id: 1, title: "Editing video", tool: "Alight Motion", level: "Ahli" },
-  { id: 2, title: "Editing video", tool: "CapCut", level: "Menengah" },
-  { id: 3, title: "Desain", tool: "Photoshop", level: "Pemula" },
-  { id: 4, title: "Desain", tool: "Canva", level: "Pemula" },
-  { id: 5, title: "Web development", tool: "HTML, CSS, JavaScript", level: "Menengah" },
+  {
+    id: 1,
+    title: "Editing video",
+    tools: [
+      { name: "Alight Motion", level: "Ahli" },
+      { name: "CapCut", level: "Menengah" },
+    ],
+  },
+  {
+    id: 2,
+    title: "Desain",
+    tools: [
+      { name: "Photoshop", level: "Pemula" },
+      { name: "Canva", level: "Pemula" },
+    ],
+  },
+  {
+    id: 3,
+    title: "Web development",
+    tools: [{ name: "HTML, CSS, JavaScript", level: "Menengah" }],
+  },
 ];

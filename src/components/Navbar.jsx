@@ -22,7 +22,7 @@ export default function Navbar() {
           aria-expanded={open}
           aria-controls="nav-links"
         >
-          {open ? "✕" : "☰"}
+          <span className="menu-icon" aria-hidden="true">{open ? "✕" : "☰"}</span>
         </button>
 
         <ul
