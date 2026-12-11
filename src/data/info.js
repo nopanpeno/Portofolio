@@ -4,7 +4,7 @@ import { youtubeStats as yt } from "./youtube-stats.js";
 
 export const info = {
   name: "Novan Karesa Imawan",
-  tagline: "Freelance edit video pendek dan bikin website sederhana.",
+  tagline: "Potong rapi, ritme pas, siap tayang.",
   location: "Jogja, DIY",
   education: "Mahasiswa Universitas Amikom Yogyakarta, angkatan 2024",
   photo: "images/profil.webp", // relatif ke folder public/
