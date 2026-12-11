@@ -3,7 +3,6 @@
 export const info = {
   name: "Novan Karesa Imawan",
   tagline: "Freelance edit video pendek dan bikin website sederhana.",
-  roles: ["Editor Video Pendek", "Pembuat Website"],
   location: "Jogja, DIY",
   education: "Mahasiswa Universitas Amikom Yogyakarta, angkatan 2024",
   photo: "images/profil.jpg", // relatif ke folder public/
@@ -15,6 +14,13 @@ export const info = {
     { year: "2021 - 2024", place: "SMAN 1 Lendah" },
   ],
 };
+
+// Angka bukti di hero. Perbarui kalau sudah berubah (audit 8 Des 2026).
+export const proof = [
+  { value: "24.358", label: "views di satu Short preset" },
+  { value: "41 rb", label: "subscriber di dua kanal" },
+  { value: "4", label: "website yang bisa dicoba langsung" },
+];
 
 export const services = [
   {

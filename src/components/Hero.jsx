@@ -1,33 +1,39 @@
-import { useEffect, useState } from "react";
-import { info } from "../data/info";
+import { info, proof } from "../data/info";
 
 export default function Hero() {
-  const [index, setIndex] = useState(0);
-
-  // Ganti peran setiap 2,5 detik
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setIndex((i) => (i + 1) % info.roles.length);
-    }, 2500);
-    return () => clearInterval(timer);
-  }, []);
+  const firstName = info.name.split(" ")[0];
+  const contactHref = info.whatsapp ? `https://wa.me/${info.whatsapp}` : `mailto:${info.email}`;
 
   return (
     <header id="home" className="hero">
-      <div className="container">
-        <div>
-          <p className="eyebrow">Freelance · {info.location}</p>
-          <h1>{info.name}</h1>
-          <p className="role">
-            Saya seorang <span className="typed">{info.roles[index]}</span>
-          </p>
-          <p className="hero-lead">{info.tagline}</p>
-          <div className="btn-row">
-            <a href="#jasa" className="btn">Lihat jasa</a>
-            <a href="#kontak" className="btn btn-outline">Hubungi saya</a>
-          </div>
+      <div className="hero-text">
+        <h1>Saya {firstName}. Saya edit video pendek dan bikin website.</h1>
+        <p className="hero-lead">
+          Freelance dari {info.location}. Kirim footage atau ide, saya kerjakan sampai jadi.
+        </p>
+
+        <div className="btn-row">
+          <a
+            href={contactHref}
+            className="btn"
+            {...(info.whatsapp ? { target: "_blank", rel: "noreferrer" } : {})}
+          >
+            {info.whatsapp ? "Chat lewat WhatsApp" : "Kirim email"}
+          </a>
+          <a href="#karya" className="btn btn-ghost">Lihat karya</a>
         </div>
 
+        <div className="hero-proof">
+          {proof.map((p) => (
+            <div key={p.label}>
+              <strong>{p.value}</strong>
+              {p.label}
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="hero-panel">
         <img
           src={`${import.meta.env.BASE_URL}${info.photo}`}
           alt={`Foto ${info.name}`}
