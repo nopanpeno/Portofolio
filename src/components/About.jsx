@@ -1,4 +1,4 @@
-import { info, skills } from "../data/info";
+import { info, skills, webProjects } from "../data/info";
 
 export default function About() {
   return (
@@ -8,6 +8,15 @@ export default function About() {
         <p className="about-lead" style={{ marginTop: 24 }}>
           Mahasiswa Amikom Yogyakarta, tinggal di {info.location}. Edit video dan website saya
           kerjakan sendiri dari ide sampai jadi.
+        </p>
+        <p className="about-body">
+          Untuk video, saya mengedit Shorts, Reels, dan TikTok, dari footage mentah atau hasil AI.
+          Di kanal sendiri saya juga membuat shorts dengan preset Alight Motion dan shorts edukasi,
+          dari ide dan naskah sampai editing.
+        </p>
+        <p className="about-body">
+          Untuk website, saya membuat katalog dengan tombol WhatsApp dan tools kecil yang bisa langsung
+          dipakai di browser. Ada {webProjects.length} website yang bisa dicoba langsung di bagian Karya.
         </p>
 
         <div className="about-cols">
