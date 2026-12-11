@@ -69,6 +69,13 @@ export const webProjects = [
     desc: "Halaman hub yang merangkum semua web tools saya.",
     demo: "https://nopanpeno.github.io/NvanHub/",
   },
+  {
+    id: 5,
+    title: "NvanPlay",
+    subtitle: "Kumpulan game kecil di browser",
+    desc: "Game kecil yang langsung bisa dimainkan di browser, tanpa akun.",
+    demo: "https://nopanpeno.github.io/NvanPlay/",
+  },
 ];
 
 // Karya video. Yang diisi manual hanya judul, catatan, handle kanal, dan link.
@@ -114,17 +121,24 @@ export const videoGroups = videoSources.map((g) => ({
 }));
 
 // Angka bukti di hero, dihitung dari data YouTube yang sama.
-const presetViews = Math.max(0, ...videoSources[0].items.map((v) => yt.videos[idOf(v.url)] ?? 0));
+const shortViewCounts = videoSources.flatMap((g) =>
+  g.items.map((v) => yt.videos[idOf(v.url)]).filter((n) => n != null),
+);
+const avgViews = shortViewCounts.length
+  ? Math.round(shortViewCounts.reduce((a, b) => a + b, 0) / shortViewCounts.length)
+  : null;
 const totalSubs = Object.values(yt.channels).reduce((sum, n) => sum + n, 0);
 
 export const proof = [
-  { value: presetViews.toLocaleString("id-ID"), label: "views di satu Short preset" },
+  { value: avgViews == null ? "" : avgViews.toLocaleString("id-ID"), label: "rata-rata views per Short" },
   { value: `${Math.round(totalSubs / 1000)} rb`, label: "subscriber di dua kanal" },
-  { value: "4", label: "website yang bisa dicoba langsung" },
+  { value: String(webProjects.length), label: "website yang bisa dicoba langsung" },
 ];
 
 export const skills = [
   { id: 1, title: "Editing video", tool: "Alight Motion", level: "Ahli" },
-  { id: 2, title: "Desain", tool: "Photoshop", level: "Pemula" },
-  { id: 3, title: "Web development", tool: "HTML, CSS, JavaScript, C++", level: "Pemula" },
+  { id: 2, title: "Editing video", tool: "CapCut", level: "Menengah" },
+  { id: 3, title: "Desain", tool: "Photoshop", level: "Pemula" },
+  { id: 4, title: "Desain", tool: "Canva", level: "Pemula" },
+  { id: 5, title: "Web development", tool: "HTML, CSS, JavaScript", level: "Menengah" },
 ];

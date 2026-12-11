@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <header id="home" className="hero">
       <div className="hero-text">
-        <h1>Saya {firstName}. Saya edit video pendek dan bikin website.</h1>
+        <h1>Saya {firstName}. Edit video pendek dan bikin website.</h1>
         <p className="hero-lead">
           Freelance dari {info.location}. Kirim footage atau ide, saya kerjakan sampai jadi.
         </p>
