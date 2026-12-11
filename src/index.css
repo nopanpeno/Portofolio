@@ -65,7 +65,7 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 .hero-proof strong { display: block; font-family: var(--head); font-size: 1.5rem; color: var(--ink); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 
 .hero-panel { position: relative; background: var(--blue); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
-.hero-tag { position: absolute; top: 40px; left: 32px; right: 32px; z-index: 1; color: #fff; font-family: var(--head); font-size: 1.25rem; line-height: 1.35; letter-spacing: -0.01em; }
+.hero-tag { position: absolute; top: 40px; left: 32px; right: 32px; z-index: 1; color: #fff; font-family: "Syne Variable", "Syne", system-ui, sans-serif; font-size: 1.25rem; line-height: 1.35; letter-spacing: -0.01em; }
 .hero-photo { width: 100%; height: auto; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 10%); mask-image: linear-gradient(to bottom, transparent, #000 10%); }
 
 /* Sections */
