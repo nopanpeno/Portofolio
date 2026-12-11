@@ -34,6 +34,7 @@ export default function Hero() {
       </div>
 
       <div className="hero-panel">
+        <p className="hero-tag">{info.tagline}</p>
         <img
           src={`${import.meta.env.BASE_URL}${info.photo}`}
           alt={`Foto ${info.name}`}
