@@ -5,7 +5,6 @@ const links = [
   { href: "#jasa", label: "Jasa" },
   { href: "#karya", label: "Karya" },
   { href: "#tentang", label: "Tentang" },
-  { href: "#skills", label: "Skill" },
 ];
 
 export default function Navbar() {
