@@ -7,7 +7,7 @@ export const info = {
   tagline: "Freelance edit video pendek dan bikin website sederhana.",
   location: "Jogja, DIY",
   education: "Mahasiswa Universitas Amikom Yogyakarta, angkatan 2024",
-  photo: "images/profil.jpg", // relatif ke folder public/
+  photo: "images/profil.webp", // relatif ke folder public/
   email: "nopanpeno@gmail.com",
   whatsapp: "6282225115772", // kode negara tanpa +. Kosong = tombol tidak tampil.
   youtube: "https://www.youtube.com/@JvstNovan_",
@@ -38,6 +38,16 @@ export const services = [
     ],
   },
 ];
+
+// Alur kerja dan harga. Belum ada harga tetap, jadi tulis penawaran saja.
+export const process = [
+  { id: 1, title: "Kirim brief", desc: "Kirim footage atau ide lewat WhatsApp." },
+  { id: 2, title: "Saya kerjakan", desc: "Saya kirim hasil awal, biasanya dalam beberapa hari." },
+  { id: 3, title: "Revisi lalu selesai", desc: "Satu putaran revisi gratis, lalu file final dikirim." },
+];
+
+export const pricing =
+  "Harga menyesuaikan durasi dan tingkat edit. Chat dulu, saya kirim penawaran. Klien pertama dapat harga perkenalan.";
 
 // Website yang saya buat. Semua demo bisa dibuka langsung.
 export const webProjects = [
