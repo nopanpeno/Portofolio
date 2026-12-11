@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "0 1 * * *" # tiap hari 08:00 WIB (01:00 UTC), untuk memperbarui angka YouTube
 
 permissions:
   contents: read
@@ -24,6 +26,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Ambil views dan subscriber YouTube
+        run: node scripts/fetch-youtube.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
