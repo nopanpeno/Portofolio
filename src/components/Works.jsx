@@ -12,8 +12,9 @@ export default function Works() {
 
         <h3 className="sub-head" style={{ marginTop: 40 }}>{w.webHead}</h3>
         <div className="web-list">
-          {c.webProjects.map((p) => (
-            <a key={p.id} href={p.demo} target="_blank" rel="noreferrer" className="web-row">
+          {c.webProjects.map((p, i) => (
+            <a key={p.id} href={p.demo} target="_blank" rel="noreferrer" className="web-card">
+              <span className="web-no" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
               <h3>
                 {p.title}
                 <span className="sub">{p.subtitle}</span>
