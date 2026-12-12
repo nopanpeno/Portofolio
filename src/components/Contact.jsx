@@ -1,24 +1,27 @@
-import { info } from "../data/info";
+import { useI18n } from "../i18n/context";
 
 export default function Contact() {
+  const { c } = useI18n();
+  const u = c.ui.contact;
+
   return (
     <section id="kontak" className="section tint contact">
       <div className="container">
-        <h2>Punya proyek video atau website?</h2>
-        <p>Ceritakan kebutuhanmu. Saya balas dan kasih gambaran pengerjaannya.</p>
+        <h2>{u.title}</h2>
+        <p>{u.text}</p>
 
         <div className="btn-row">
-          {info.whatsapp && (
-            <a href={`https://wa.me/${info.whatsapp}`} target="_blank" rel="noreferrer" className="btn">
-              Chat lewat WhatsApp
+          {c.whatsapp && (
+            <a href={`https://wa.me/${c.whatsapp}`} target="_blank" rel="noreferrer" className="btn">
+              {c.ui.cta.whatsapp}
             </a>
           )}
-          <a href={`mailto:${info.email}`} className={info.whatsapp ? "btn btn-ghost" : "btn"}>
-            Kirim email
+          <a href={`mailto:${c.email}`} className={c.whatsapp ? "btn btn-ghost" : "btn"}>
+            {c.ui.cta.email}
           </a>
         </div>
 
-        <a href={`mailto:${info.email}`} className="contact-mail">{info.email}</a>
+        <a href={`mailto:${c.email}`} className="contact-mail">{c.email}</a>
       </div>
     </section>
   );

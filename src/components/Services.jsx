@@ -1,21 +1,24 @@
-import { services, process, pricing } from "../data/info";
+import { useI18n } from "../i18n/context";
 
 export default function Services() {
+  const { c } = useI18n();
+  const s = c.ui.services;
+
   return (
     <section id="jasa" className="section">
       <div className="container split">
         <div className="side">
-          <h2>Jasa</h2>
-          <p>Dua hal yang saya kerjakan. Contoh hasilnya ada di bagian Karya.</p>
+          <h2>{s.title}</h2>
+          <p>{s.intro}</p>
         </div>
 
         <div>
-          {services.map((s) => (
-            <article key={s.id} className="service">
-              <h3>{s.title}</h3>
-              <p className="service-desc">{s.desc}</p>
+          {c.services.map((svc) => (
+            <article key={svc.id} className="service">
+              <h3>{svc.title}</h3>
+              <p className="service-desc">{svc.desc}</p>
               <ul>
-                {s.points.map((p) => (
+                {svc.points.map((p) => (
                   <li key={p}>{p}</li>
                 ))}
               </ul>
@@ -23,16 +26,16 @@ export default function Services() {
           ))}
 
           <div className="process">
-            <h3>Cara kerja</h3>
+            <h3>{s.process}</h3>
             <ol>
-              {process.map((p) => (
+              {c.process.map((p) => (
                 <li key={p.id}>
                   <strong>{p.title}</strong>
                   <span>{p.desc}</span>
                 </li>
               ))}
             </ol>
-            <p className="pricing">{pricing}</p>
+            <p className="pricing">{c.pricing}</p>
           </div>
         </div>
       </div>

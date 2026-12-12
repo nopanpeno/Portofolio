@@ -1,24 +1,27 @@
 import { useState } from "react";
-import { info } from "../data/info";
-
-const links = [
-  { href: "#jasa", label: "Jasa" },
-  { href: "#karya", label: "Karya" },
-  { href: "#tentang", label: "Tentang" },
-];
+import { useI18n } from "../i18n/context";
+import LangToggle from "./LangToggle";
 
 export default function Navbar() {
+  const { c } = useI18n();
   const [open, setOpen] = useState(false);
+  const n = c.ui.nav;
+
+  const links = [
+    { href: "#jasa", label: n.services },
+    { href: "#karya", label: n.work },
+    { href: "#tentang", label: n.about },
+  ];
 
   return (
-    <nav className="navbar" aria-label="Utama">
+    <nav className="navbar" aria-label={n.main}>
       <div className="container">
-        <a href="#home" className="logo">{info.name}</a>
+        <a href="#home" className="logo">{c.name}</a>
 
         <button
           className="menu-btn"
           onClick={() => setOpen(!open)}
-          aria-label={open ? "Tutup menu" : "Buka menu"}
+          aria-label={open ? n.close : n.open}
           aria-expanded={open}
           aria-controls="nav-links"
         >
@@ -36,7 +39,10 @@ export default function Navbar() {
             </li>
           ))}
           <li>
-            <a href="#kontak" className="nav-cta">Hubungi saya</a>
+            <a href="#kontak" className="nav-cta">{n.contact}</a>
+          </li>
+          <li className="lang-item">
+            <LangToggle />
           </li>
         </ul>
       </div>
