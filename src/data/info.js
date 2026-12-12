@@ -21,7 +21,7 @@ const webLinks = [
   { id: 2, title: "NvanPass", demo: "https://nopanpeno.github.io/NvanPass/" },
   { id: 3, title: "NvanQR", demo: "https://nopanpeno.github.io/NvanQR/" },
   { id: 4, title: "NvanHub", demo: "https://nopanpeno.github.io/NvanHub/" },
-  { id: 5, title: "NvanPlay", demo: "https://nopanpeno.github.io/NvanPlay/", image: "images/works/nvanplay.webp" },
+  { id: 5, title: "NvanPlay", demo: "https://nopanpeno.github.io/NvanPlay/" },
 ];
 
 // Link dan judul video sama di semua bahasa, karena judulnya judul asli di YouTube.

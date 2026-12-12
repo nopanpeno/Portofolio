@@ -24,33 +24,22 @@ export default function Works() {
 
         <h3 className="sub-head" style={{ marginTop: 40 }}>{w.webHead}</h3>
         <div className="web-list">
-          {c.webProjects.map((p, i) => (
-            <article key={p.id} className="web-card">
-              {p.image && (
-                <img
-                  className="web-img"
-                  src={`${import.meta.env.BASE_URL}${p.image}`}
-                  alt=""
-                  width="800"
-                  height="420"
-                  loading="lazy"
-                />
-              )}
-              <span className="web-no" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+          {c.webProjects.map((p) => (
+            <div key={p.id} className="web-row">
               <h3>
                 {p.title}
                 <span className="sub">{p.subtitle}</span>
               </h3>
               <p>{p.desc}</p>
               <div className="web-actions">
-                <button type="button" className="btn btn-ghost" onClick={() => openPreview(p)}>
+                <button type="button" className="preview-btn" onClick={() => openPreview(p)}>
                   {c.ui.cta.preview}
                 </button>
                 <a href={p.demo} target="_blank" rel="noreferrer" className="go">
                   {c.ui.cta.openDemo}
                 </a>
               </div>
-            </article>
+            </div>
           ))}
         </div>
 

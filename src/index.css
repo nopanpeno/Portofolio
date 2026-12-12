@@ -100,28 +100,13 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 
 /* Karya: website */
 .sub-head { font-size: 1.3rem; margin-bottom: 8px; }
-.web-list { display: grid; gap: 28px; grid-template-columns: 1fr; }
-@media (min-width: 640px) { .web-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1000px) { .web-list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.web-card {
-  position: relative; display: flex; flex-direction: column; gap: 12px; min-width: 0;
-  padding: 28px; background: var(--bg); text-decoration: none;
-  border: 2px solid var(--ink); border-radius: 10px; box-shadow: 6px 6px 0 var(--blue);
-}
-.web-card h3 { padding-right: 56px; font-size: clamp(1.5rem, 2.6vw, 1.85rem); }
-.web-card .sub { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 4px; font-family: var(--body); font-weight: 400; letter-spacing: 0; }
-.web-card p { color: var(--muted); }
-.web-no {
-  position: absolute; top: 20px; right: 20px; padding: 0 10px;
-  background: var(--blue); color: #fff; border: 2px solid var(--ink); border-radius: 8px;
-  font-family: var(--head); font-weight: 650; font-size: 1rem; line-height: 1.6;
-}
-.web-card .go { margin-top: auto; padding-top: 8px; font-weight: 600; color: var(--blue); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .web-card { transition: transform 150ms ease-out, box-shadow 150ms ease-out; }
-  .web-card:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 var(--blue); }
-  .web-card:hover h3 { color: var(--blue); }
-}
+.web-list { border-top: 1px solid var(--ink); }
+.web-row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) auto; gap: 24px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.web-row h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.web-row .sub { display: block; color: var(--muted); font-size: 0.95rem; margin-top: 4px; font-family: var(--body); font-weight: 400; letter-spacing: 0; }
+.web-row p { color: var(--muted); }
+.web-row .go { font-weight: 600; color: var(--blue); white-space: nowrap; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.web-row:hover h3 { color: var(--blue); }
 
 /* Karya: video */
 .video-block { margin-top: 64px; }
@@ -175,6 +160,7 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
   .hero-photo { width: auto; height: 100%; max-width: 100%; -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); }
   .split { grid-template-columns: 1fr; gap: 28px; }
   .split > .side { position: static; }
+  .web-row { grid-template-columns: 1fr; gap: 8px; }
   .channels, .about-cols { grid-template-columns: 1fr; }
   .process ol { grid-template-columns: 1fr; }
 }
@@ -197,10 +183,11 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
   .menu-icon, .nav-links, .nav-links.open { transition: none; }
 }
 
-/* Kartu karya: gambar, tombol aksi, dan dialog preview */
-.web-img { width: 100%; height: auto; aspect-ratio: 800 / 420; object-fit: cover; border: 2px solid var(--ink); border-radius: 8px; }
-.web-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: auto; padding-top: 8px; }
-.web-actions .btn { min-height: 44px; cursor: pointer; font: inherit; font-weight: 600; }
+/* Tombol preview dan dialog demo */
+.web-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 12px; }
+@media (min-width: 761px) { .web-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; } }
+.preview-btn { min-height: 44px; padding: 0 18px; background: none; color: var(--ink); border: 2px solid var(--ink); border-radius: 6px; font: inherit; font-weight: 600; cursor: pointer; }
+.preview-btn:hover { background: var(--ink); color: #fff; }
 .web-actions .go { display: inline-flex; align-items: center; min-height: 44px; }
 
 .preview { width: min(1120px, calc(100vw - 32px)); height: min(85vh, 900px); margin: auto; padding: 0; background: var(--bg); color: var(--ink); border: 2px solid var(--ink); border-radius: 10px; box-shadow: 8px 8px 0 var(--blue); }
