@@ -2,7 +2,6 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import '@fontsource-variable/space-grotesk'
 import '@fontsource-variable/figtree'
-import '@fontsource-variable/syne'
 import './index.css'
 import App from './App.jsx'
 

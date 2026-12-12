@@ -10,8 +10,9 @@ import LanguageProvider from "./i18n/LanguageProvider";
 export default function App() {
   return (
     <LanguageProvider>
+      <a href="#main" className="skip-link">Lewati ke konten</a>
       <Navbar />
-      <main>
+      <main id="main">
         <Hero />
         <Services />
         <Works />

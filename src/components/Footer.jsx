@@ -8,7 +8,6 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container">
-        <p>{c.name}</p>
         <p>{c.ui.footer(YEAR, c.name)}</p>
       </div>
     </footer>
