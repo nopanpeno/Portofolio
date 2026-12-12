@@ -5,7 +5,7 @@
 import { youtubeStats as yt } from "./youtube-stats.js";
 
 export const LANGS = ["id", "en"];
-export const DEFAULT_LANG = "id";
+export const DEFAULT_LANG = "en";
 
 const shared = {
   name: "Novan Karesa Imawan",
@@ -59,7 +59,7 @@ const text = {
     htmlTitle: "Novan · Editor Video & Pembuat Website",
     metaDescription: "Novan Karesa Imawan, freelance edit video pendek dan bikin website sederhana.",
     tagline: "Potong rapi, ritme pas, siap tayang.",
-    location: "Jogja, DIY",
+    location: "Yogyakarta, Indonesia",
     education: "Mahasiswa Universitas Amikom Yogyakarta, angkatan 2024",
     history: [
       { year: "2024 - sekarang", place: "Universitas Amikom Yogyakarta" },
