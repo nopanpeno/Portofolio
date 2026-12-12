@@ -91,7 +91,7 @@ const text = {
     pricing:
       "Harga menyesuaikan durasi dan tingkat edit. Chat dulu, saya kirim penawaran. Klien pertama dapat harga perkenalan.",
     webProjects: [
-      { subtitle: "Konverter file all-in-one", desc: "355 tool konversi file, dijelaskan di README proyek." },
+      { subtitle: "Konverter file all-in-one", desc: "355 alat konversi file dalam satu tempat." },
       { subtitle: "Kirim file browser ke browser", desc: "Kirim file lewat WebRTC dan QR, tanpa server." },
       { subtitle: "Generator dan pembaca QR", desc: "QR untuk teks dan Wi-Fi, unduh sebagai PNG atau SVG." },
       { subtitle: "Kumpulan semua proyek", desc: "Halaman hub yang merangkum semua web tools saya." },
@@ -233,7 +233,7 @@ const text = {
     pricing:
       "Price depends on length and edit level. Chat first and I'll send a quote. First-time clients get an intro price.",
     webProjects: [
-      { subtitle: "All-in-one file converter", desc: "355 file conversion tools, explained in the project README." },
+      { subtitle: "All-in-one file converter", desc: "355 file conversion tools in one place." },
       { subtitle: "Send files browser to browser", desc: "Send files via WebRTC and QR, no server needed." },
       { subtitle: "QR code generator and reader", desc: "QR codes for text and Wi-Fi, download as PNG or SVG." },
       { subtitle: "A collection of all my projects", desc: "A hub page that gathers all my web tools." },
