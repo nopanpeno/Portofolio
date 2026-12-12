@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 // Embed ringan: tampil thumbnail dulu, iframe YouTube baru dimuat setelah diklik.
-export default function LiteShort({ id, title }) {
+export default function LiteShort({ id, title, label }) {
   const [play, setPlay] = useState(false);
 
   return (
@@ -14,7 +14,7 @@ export default function LiteShort({ id, title }) {
           allowFullScreen
         />
       ) : (
-        <button type="button" onClick={() => setPlay(true)} aria-label={`Putar: ${title}`}>
+        <button type="button" onClick={() => setPlay(true)} aria-label={label}>
           <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" onError={(e) => { e.currentTarget.style.display = "none"; }} />
           <span className="lite-play" aria-hidden="true" />
         </button>

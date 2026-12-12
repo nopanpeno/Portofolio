@@ -1,30 +1,29 @@
-import { info, proof } from "../data/info";
+import { useI18n } from "../i18n/context";
 
 export default function Hero() {
-  const firstName = info.name.split(" ")[0];
-  const contactHref = info.whatsapp ? `https://wa.me/${info.whatsapp}` : `mailto:${info.email}`;
+  const { c } = useI18n();
+  const firstName = c.name.split(" ")[0];
+  const contactHref = c.whatsapp ? `https://wa.me/${c.whatsapp}` : `mailto:${c.email}`;
 
   return (
     <header id="home" className="hero">
       <div className="hero-text">
-        <h1>Saya {firstName}. Edit video pendek dan bikin website.</h1>
-        <p className="hero-lead">
-          Freelance dari {info.location}. Kirim footage atau ide, saya kerjakan sampai jadi.
-        </p>
+        <h1>{c.ui.hero.title(firstName)}</h1>
+        <p className="hero-lead">{c.ui.hero.lead(c.location)}</p>
 
         <div className="btn-row">
           <a
             href={contactHref}
             className="btn"
-            {...(info.whatsapp ? { target: "_blank", rel: "noreferrer" } : {})}
+            {...(c.whatsapp ? { target: "_blank", rel: "noreferrer" } : {})}
           >
-            {info.whatsapp ? "Chat lewat WhatsApp" : "Kirim email"}
+            {c.whatsapp ? c.ui.cta.whatsapp : c.ui.cta.email}
           </a>
-          <a href="#karya" className="btn btn-ghost">Lihat karya</a>
+          <a href="#karya" className="btn btn-ghost">{c.ui.cta.work}</a>
         </div>
 
         <div className="hero-proof">
-          {proof.map((p) => (
+          {c.proof.map((p) => (
             <div key={p.label}>
               <strong>{p.value}</strong>
               {p.label}
@@ -34,10 +33,10 @@ export default function Hero() {
       </div>
 
       <div className="hero-panel">
-        <p className="hero-tag">{info.tagline}</p>
+        <p className="hero-tag">{c.tagline}</p>
         <img
-          src={`${import.meta.env.BASE_URL}${info.photo}`}
-          alt={`Foto ${info.name}`}
+          src={`${import.meta.env.BASE_URL}${c.photo}`}
+          alt={c.ui.hero.photoAlt(c.name)}
           className="hero-photo"
         />
       </div>

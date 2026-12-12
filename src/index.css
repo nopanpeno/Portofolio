@@ -42,6 +42,10 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 .nav-links a:hover { color: var(--ink); }
 .nav-links .nav-cta { color: #fff; background: var(--blue); padding: 8px 16px; border-radius: 6px; font-weight: 600; }
 .nav-links .nav-cta:hover { background: var(--blue-deep); color: #fff; }
+.lang-toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.lang-btn { background: none; border: 0; padding: 6px 10px; font: inherit; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; color: var(--muted); cursor: pointer; }
+.lang-btn:hover { color: var(--ink); }
+.lang-btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
 .menu-btn { display: none; background: none; border: 1px solid var(--line); border-radius: 6px; width: 40px; height: 40px; font-size: 1.1rem; color: var(--ink); cursor: pointer; }
 
 /* Buttons */
@@ -169,6 +173,8 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
   .nav-links li { border-top: 1px solid var(--line); }
   .nav-links a { display: block; padding: 14px var(--pad); color: var(--ink); }
   .nav-links .nav-cta { margin: 12px var(--pad); text-align: center; color: #fff; }
+  .nav-links .lang-item { padding: 12px var(--pad); border-top: 1px solid var(--line); }
+  .nav-links .lang-item .lang-toggle { display: flex; width: fit-content; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

@@ -1,29 +1,22 @@
-import { info, skills, webProjects } from "../data/info";
+import { useI18n } from "../i18n/context";
 
 export default function About() {
+  const { c } = useI18n();
+  const a = c.ui.about;
+
   return (
     <section id="tentang" className="section">
       <div className="container">
-        <h2>Tentang</h2>
-        <p className="about-lead" style={{ marginTop: 24 }}>
-          Mahasiswa Amikom Yogyakarta, tinggal di {info.location}. Edit video dan website saya
-          kerjakan sendiri dari ide sampai jadi.
-        </p>
-        <p className="about-body">
-          Untuk video, saya mengedit Shorts, Reels, dan TikTok, dari footage mentah atau hasil AI.
-          Di kanal sendiri saya juga membuat shorts dengan preset Alight Motion dan shorts edukasi,
-          dari ide dan naskah sampai editing.
-        </p>
-        <p className="about-body">
-          Untuk website, saya membuat katalog dengan tombol WhatsApp dan tools kecil yang bisa langsung
-          dipakai di browser. Ada {webProjects.length} website yang bisa dicoba langsung di bagian Karya.
-        </p>
+        <h2>{c.ui.nav.about}</h2>
+        <p className="about-lead" style={{ marginTop: 24 }}>{a.lead(c.location)}</p>
+        <p className="about-body">{a.video}</p>
+        <p className="about-body">{a.web(c.webProjects.length)}</p>
 
         <div className="about-cols">
           <div>
-            <h3>Skill</h3>
+            <h3>{a.skills}</h3>
             <ul>
-              {skills.map((s) => (
+              {c.skills.map((s) => (
                 <li key={s.id}>
                   <strong>{s.title}</strong>
                   <span>{s.tools.map((t) => `${t.name} (${t.level.toLowerCase()})`).join(", ")}</span>
@@ -33,9 +26,9 @@ export default function About() {
           </div>
 
           <div>
-            <h3>Pendidikan</h3>
+            <h3>{a.education}</h3>
             <ul>
-              {info.history.map((h) => (
+              {c.history.map((h) => (
                 <li key={h.year}>
                   <strong>{h.place}</strong>
                   <span>{h.year}</span>
