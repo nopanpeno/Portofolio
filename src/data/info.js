@@ -21,7 +21,7 @@ const webLinks = [
   { id: 2, title: "NvanPass", demo: "https://nopanpeno.github.io/NvanPass/" },
   { id: 3, title: "NvanQR", demo: "https://nopanpeno.github.io/NvanQR/" },
   { id: 4, title: "NvanHub", demo: "https://nopanpeno.github.io/NvanHub/" },
-  { id: 5, title: "NvanPlay", demo: "https://nopanpeno.github.io/NvanPlay/" },
+  { id: 5, title: "NvanPlay", demo: "https://nopanpeno.github.io/NvanPlay/", image: "images/works/nvanplay.webp" },
 ];
 
 // Link dan judul video sama di semua bahasa, karena judulnya judul asli di YouTube.
@@ -159,6 +159,9 @@ const text = {
         email: "Kirim email",
         work: "Lihat karya",
         openDemo: "Buka demo",
+        preview: "Lihat preview",
+        newTab: "Buka di tab baru",
+        close: "Tutup",
         openChannel: "Buka kanal",
       },
       about: {
@@ -299,6 +302,9 @@ const text = {
         email: "Send email",
         work: "See my work",
         openDemo: "Open demo",
+        preview: "View preview",
+        newTab: "Open in new tab",
+        close: "Close",
         openChannel: "Open channel",
       },
       about: {
