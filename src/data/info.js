@@ -159,6 +159,9 @@ const text = {
         email: "Kirim email",
         work: "Lihat karya",
         openDemo: "Buka demo",
+        preview: "Lihat preview",
+        newTab: "Buka di tab baru",
+        close: "Tutup",
         openChannel: "Buka kanal",
       },
       about: {
@@ -299,6 +302,9 @@ const text = {
         email: "Send email",
         work: "See my work",
         openDemo: "Open demo",
+        preview: "View preview",
+        newTab: "Open in new tab",
+        close: "Close",
         openChannel: "Open channel",
       },
       about: {
