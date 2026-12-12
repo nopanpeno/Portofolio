@@ -59,7 +59,7 @@ const text = {
     htmlTitle: "Novan · Editor Video & Pembuat Website",
     metaDescription: "Novan Karesa Imawan, freelance edit video pendek dan bikin website sederhana.",
     tagline: "Potong rapi, ritme pas, siap tayang.",
-    location: "Jogja, Indonesia",
+    location: "Yogyakarta, Indonesia",
     education: "Mahasiswa Universitas Amikom Yogyakarta, angkatan 2024",
     history: [
       { year: "2024 - sekarang", place: "Universitas Amikom Yogyakarta" },
@@ -205,7 +205,7 @@ const text = {
     htmlTitle: "Novan · Video Editor & Website Builder",
     metaDescription: "Novan Karesa Imawan, freelance short video editing and simple websites.",
     tagline: "Clean cuts, right rhythm, ready to publish.",
-    location: "Jogja, Indonesia",
+    location: "Yogyakarta, Indonesia",
     education: "Student at Amikom University Yogyakarta, class of 2024",
     history: [
       { year: "2024 - present", place: "Amikom University Yogyakarta" },
