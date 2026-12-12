@@ -7,9 +7,11 @@ export default function Works() {
   const w = c.ui.works;
   const dialogRef = useRef(null);
   const [current, setCurrent] = useState(null);
+  const [previewLoaded, setPreviewLoaded] = useState(false);
 
   // Iframe hanya ada saat preview dibuka, jadi game dan WebRTC berhenti saat ditutup.
   function openPreview(p) {
+    setPreviewLoaded(false);
     setCurrent(p);
     dialogRef.current?.showModal();
   }
@@ -63,7 +65,23 @@ export default function Works() {
               </button>
             </div>
             {current && (
-              <iframe className="preview-frame" src={current.demo} title={`Preview ${current.title}`} />
+              <div className="preview-body">
+                {!previewLoaded && (
+                  <p className="preview-status" role="status">{c.ui.cta.previewLoading}</p>
+                )}
+                <iframe
+                  className="preview-frame"
+                  src={current.demo}
+                  title={`Preview ${current.title}`}
+                  onLoad={() => setPreviewLoaded(true)}
+                />
+                <p className="preview-hint">
+                  {c.ui.cta.previewHint}{" "}
+                  <a href={current.demo} target="_blank" rel="noreferrer" className="link">
+                    {c.ui.cta.newTab}
+                  </a>
+                </p>
+              </div>
             )}
           </div>
         </dialog>

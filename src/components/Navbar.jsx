@@ -1,11 +1,25 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useI18n } from "../i18n/context";
 import LangToggle from "./LangToggle";
 
 export default function Navbar() {
   const { c } = useI18n();
   const [open, setOpen] = useState(false);
+  const menuBtnRef = useRef(null);
   const n = c.ui.nav;
+
+  // Escape menutup menu dan mengembalikan fokus ke tombol menu.
+  useEffect(() => {
+    if (!open) return;
+    function onKey(e) {
+      if (e.key === "Escape") {
+        setOpen(false);
+        menuBtnRef.current?.focus();
+      }
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
 
   const links = [
     { href: "#jasa", label: n.services },
@@ -19,6 +33,7 @@ export default function Navbar() {
         <a href="#home" className="logo">{c.name}</a>
 
         <button
+          ref={menuBtnRef}
           className="menu-btn"
           onClick={() => setOpen(!open)}
           aria-label={open ? n.close : n.open}
