@@ -52,6 +52,9 @@ export const videoSources = [
 
 const compact = (n) =>
   new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(n);
+// Sama seperti compact, tapi format Indonesia (41,2 rb).
+const compactId = (n) =>
+  new Intl.NumberFormat("id-ID", { notation: "compact", maximumFractionDigits: 1 }).format(n);
 
 const text = {
   id: {
@@ -195,9 +198,8 @@ const text = {
     },
     format: {
       views: (n) => `${n.toLocaleString("id-ID")} views`,
-      subs: (n) =>
-        `${(n / 1000).toLocaleString("id-ID", { maximumFractionDigits: 1 })} rb subscriber`,
-      total: (n) => `${Math.round(n / 1000)} rb`,
+      subs: (n) => `${compactId(n)} subscriber`,
+      total: (n) => compactId(n),
       number: (n) => n.toLocaleString("id-ID"),
     },
   },
