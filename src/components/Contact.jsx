@@ -25,7 +25,7 @@ export default function Contact() {
         </div>
 
         <a href={`mailto:${c.email}`} className="contact-mail">{c.email}</a>
-        <a href={c.github} target="_blank" rel="noreferrer" className="contact-github">github.com/nopanpeno</a>
+        <a href={c.github} target="_blank" rel="noreferrer" className="contact-mail contact-github">github.com/nopanpeno</a>
       </div>
     </section>
   );
