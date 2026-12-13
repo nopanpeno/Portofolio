@@ -119,6 +119,9 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 .video-list a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
 .video-list .views { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.95rem; }
 .channel .link { display: inline-block; margin-top: 16px; }
+.channel .link-ic { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; text-decoration: none; }
+.link-ic svg { flex: none; }
+.link-ic span, .link-ic:hover span { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
 .lite-short { position: relative; width: min(100%, 220px); aspect-ratio: 9 / 16; margin-bottom: 20px; background: #0e1525; border-radius: 8px; overflow: hidden; }
 .lite-short button { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
 .lite-short img { width: 100%; height: 100%; object-fit: cover; display: block; }
