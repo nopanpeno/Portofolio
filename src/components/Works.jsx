@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import { useI18n } from "../i18n/context";
 import LiteShort from "./LiteShort";
+import { PlayIcon } from "./icons";
 
 export default function Works() {
   const { c } = useI18n();
@@ -106,8 +107,9 @@ export default function Works() {
                     </li>
                   ))}
                 </ul>
-                <a href={g.channel} target="_blank" rel="noreferrer" className="link">
-                  {c.ui.cta.openChannel}
+                <a href={g.channel} target="_blank" rel="noreferrer" className="link link-ic">
+                  <PlayIcon />
+                  <span>{c.ui.cta.openChannel}</span>
                 </a>
               </div>
             ))}

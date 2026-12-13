@@ -1,4 +1,5 @@
 import { useI18n } from "../i18n/context";
+import { ChatIcon, GridIcon, MailIcon } from "./icons";
 
 export default function Hero() {
   const { c } = useI18n();
@@ -17,9 +18,13 @@ export default function Hero() {
             className="btn"
             {...(c.whatsapp ? { target: "_blank", rel: "noreferrer" } : {})}
           >
+            {c.whatsapp ? <ChatIcon /> : <MailIcon />}
             {c.whatsapp ? c.ui.cta.whatsapp : c.ui.cta.email}
           </a>
-          <a href="#karya" className="btn btn-ghost">{c.ui.cta.work}</a>
+          <a href="#karya" className="btn btn-ghost">
+            <GridIcon />
+            {c.ui.cta.work}
+          </a>
         </div>
 
         <div className="hero-proof">
