@@ -94,6 +94,10 @@ export default function Works() {
               <div key={g.id} className="channel">
                 <h4>{g.title}</h4>
                 <p className="meta">{g.subs}. {g.note}</p>
+                <a href={g.channel} target="_blank" rel="noreferrer" className="link link-ic">
+                  <PlayIcon />
+                  <span>{c.ui.cta.openChannel}</span>
+                </a>
                 <LiteShort
                   id={g.items[0].url.split("/shorts/")[1]}
                   title={g.items[0].title}
@@ -107,10 +111,6 @@ export default function Works() {
                     </li>
                   ))}
                 </ul>
-                <a href={g.channel} target="_blank" rel="noreferrer" className="link link-ic">
-                  <PlayIcon />
-                  <span>{c.ui.cta.openChannel}</span>
-                </a>
               </div>
             ))}
           </div>
