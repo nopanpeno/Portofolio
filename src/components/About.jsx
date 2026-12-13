@@ -1,5 +1,13 @@
 import { useI18n } from "../i18n/context";
 
+// Kalau semua alat di satu grup punya level sama, level cukup ditulis sekali di belakang.
+function formatTools(tools) {
+  const names = tools.map((t) => t.name);
+  const levels = new Set(tools.map((t) => t.level));
+  if (levels.size === 1) return `${names.join(", ")} (${tools[0].level.toLowerCase()})`;
+  return tools.map((t) => `${t.name} (${t.level.toLowerCase()})`).join(", ");
+}
+
 export default function About() {
   const { c } = useI18n();
   const a = c.ui.about;
@@ -19,7 +27,7 @@ export default function About() {
               {c.skills.map((s) => (
                 <li key={s.id}>
                   <strong>{s.title}</strong>
-                  <span>{s.tools.map((t) => `${t.name} (${t.level.toLowerCase()})`).join(", ")}</span>
+                  <span>{formatTools(s.tools)}</span>
                 </li>
               ))}
             </ul>
