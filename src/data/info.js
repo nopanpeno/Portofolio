@@ -13,6 +13,7 @@ const shared = {
   email: "nopanpeno@gmail.com",
   whatsapp: "6282225115772", // kode negara tanpa +. Kosong = tombol tidak tampil.
   youtube: "https://www.youtube.com/@JvstNovan_",
+  github: "https://github.com/nopanpeno",
 };
 
 // Link demo website. Judul dan deskripsinya ada per bahasa di bawah.
@@ -128,6 +129,7 @@ const text = {
         tools: [
           { name: "Photoshop", level: "Pemula" },
           { name: "Canva", level: "Pemula" },
+          { name: "Figma", level: "Pemula" },
         ],
       },
       {
@@ -271,6 +273,7 @@ const text = {
         tools: [
           { name: "Photoshop", level: "Beginner" },
           { name: "Canva", level: "Beginner" },
+          { name: "Figma", level: "Beginner" },
         ],
       },
       {
