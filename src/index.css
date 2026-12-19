@@ -62,7 +62,7 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 .link:hover { color: var(--blue-deep); }
 
 /* Hero */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) clamp(300px, 28vw, 380px); min-height: min(760px, calc(100vh - 64px)); border-bottom: 1px solid var(--line); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) clamp(250px, 22vw, 300px); min-height: min(760px, calc(100vh - 64px)); border-bottom: 1px solid var(--line); }
 .hero-text { align-self: center; padding: 72px clamp(24px, 4vw, 64px) 72px max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad))); }
 .hero-text > * { max-width: 40rem; }
 .hero h1 { font-size: clamp(2.5rem, 5.6vw, 4.6rem); letter-spacing: -0.035em; line-height: 1.02; }
@@ -73,7 +73,7 @@ h1, h2, h3, h4 { text-wrap: balance; font-family: var(--head); font-weight: 650;
 .hero-proof strong { display: block; font-family: var(--head); font-size: 1.5rem; color: var(--ink); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 
 .hero-panel { position: relative; background: var(--blue); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
-.hero-tag { position: absolute; top: 40px; left: 32px; right: 32px; z-index: 1; color: #fff; font-family: var(--head); font-size: 1.25rem; line-height: 1.35; letter-spacing: -0.01em; }
+.hero-tag { position: absolute; top: 40px; left: 24px; right: 24px; z-index: 1; color: #fff; font-family: var(--head); font-size: 1.25rem; line-height: 1.35; letter-spacing: -0.01em; }
 .hero-photo { width: 100%; height: auto; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 10%); mask-image: linear-gradient(to bottom, transparent, #000 10%); }
 
 /* Sections */
